@@ -9,7 +9,9 @@ To execute the template and deploy an environment:
 4. Use the following PowerShell commands to execute the template.
 
 Login-AzureRmAccount 
+
 Select-AzureRmSubscription -SubscriptionName YOUR-SUBSCRIPTION-NAME
+
 New-AzureRmResourceGroup -Name AX2012R3ARMRG -Location EastUS -Verbose -Force -ErrorAction Stop
 
 New-AzureRmResourceGroupDeployment -Name AX2012R3ARMDeployment -ResourceGroupName AX2012R3ARMRG -TemplateUri https://<YOUR RG>.blob.core.windows.net/<YOUR BLOB>/HighAvailabilityTemplate.json -TemplateParameterFile c:\armtest\HighAvailabilityTemplate.parameters.json -Force -Verbose
