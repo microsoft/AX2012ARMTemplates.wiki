@@ -1,4 +1,4 @@
-Welcome to the AX2012ARMTemplates wiki!
+# Welcome to the AX2012ARMTemplates wiki!
 
 Using the ARM templates and scripts in this project, you can deploy a High Availability - AX 2012 R3 Environment in Azure Resource Manager. 
 
@@ -16,4 +16,4 @@ New-AzureRmResourceGroup -Name AX2012R3ARMRG -Location EastUS -Verbose -Force -E
 
 New-AzureRmResourceGroupDeployment -Name AX2012R3ARMDeployment -ResourceGroupName AX2012R3ARMRG -TemplateUri https://<YOUR RG>.blob.core.windows.net/<YOUR BLOB>/HighAvailabilityTemplate.json -TemplateParameterFile c:\armtest\HighAvailabilityTemplate.parameters.json -Force -Verbose
 
-For more details refer AX2012_ARM_Template_Documentation.pdf file in this project. 
+For more details refer [AX2012_ARM_Template_Documentation.pdf](https://github.com/Microsoft/AX2012ARMTemplates/blob/master/AX2012_ARM_Template_Documentation.pdf) file in this project. 
